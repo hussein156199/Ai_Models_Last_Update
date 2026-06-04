@@ -1,0 +1,34 @@
+To Run liver_app -->
+in (.venu) cmd -->        uvicorn liver_app:app --reload
+
+
+
+To Run liver_app2 -->
+in (.venu) cmd -->         uvicorn liver_app2:app --reload
+
+To Run liver_app3 -->
+in (.venu) cmd -->    uvicorn liver_app3:app --reload --host 0.0.0.0 --port 8000   --> http://127.0.0.1:8000
+
+
+To Run liver_app4 --> run liver_app4
+
+
+To Run diabetes_app -->
+in (.venu) cmd -->         uvicorn diabetes_app:app --reload
+
+
+
+To Run cancer_app -->
+in (.venu) cmd -->          uvicorn cancer_app:app --reload
+
+
+
+To Run heart_app:app -->
+in (.venu) cmd -->          uvicorn heart_app:app --reload
+
+
+
+To Run heart_app2 -->
+in (.venu) cmd -->          uvicorn heart_app2:app --reload
+# Run with uvicorn directly
+uvicorn heart_app2:app --reload --host 0.0.0.0 --port 8000
